@@ -388,7 +388,7 @@ jobs:
 
       - name: Upload coverage reports
         if: always()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: coverage-${{ matrix.python-version }}-${{ matrix.test-type }}
           path: |
@@ -439,7 +439,7 @@ jobs:
 
       - name: Upload manifest artifact
         if: ${{ steps.manifest.outputs.manifest_path != '' }}
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: montecito-manifest
           path: ${{ steps.manifest.outputs.manifest_path }}
