@@ -548,7 +548,7 @@ jobs:
           python-version: ${{ env.PYTHON_VERSION_LINT }}
 
       - name: Download coverage artifacts
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           pattern: coverage-*
           path: coverage-artifacts
@@ -709,7 +709,7 @@ jobs:
           python -m pip install --upgrade pip
 
       - name: Download test results
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           pattern: test-results-*
           path: test-results/
